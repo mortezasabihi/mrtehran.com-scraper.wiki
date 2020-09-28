@@ -72,10 +72,16 @@
     "status": 200,
     "data": [
         {
-            "id": "57",
-            "name": "Shadmehr Aghili",
-            "link": "https://mrtehran.com/artist/57",
-            "thumb": "https://cdnmrtehran.ir/media/artists/5dcdc3011ae8e.jpg"
+            "id": "100",
+            "name": "Masih & Arash",
+            "url": "https://mrtehran.com/artist/100",
+            "cover": "https://cdnmrtehran.ir/media/artists/5f1d88b131ec5.jpg"
+        },
+        {
+            "id": "455",
+            "name": "Mohsen Ebrahimzadeh",
+            "url": "https://mrtehran.com/artist/455",
+            "cover": "https://cdnmrtehran.ir/media/artists/5bbb72177e372.jpg"
         },
     ]
 }
