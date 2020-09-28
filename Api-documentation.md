@@ -89,7 +89,7 @@
 
 # Get single artist
 
-**URL** : `/artists/5`
+**URL** : `/artists/69`
 
 **Method** : `GET`
 
@@ -111,7 +111,7 @@
 
 # Get artist musics
 
-**URL** : `/artists/57/musics`
+**URL** : `/artists/69/musics`
 
 **Method** : `GET`
 
@@ -125,24 +125,16 @@
     "status": 200,
     "data": [
         {
-            "title": "Bi Ehsas",
-            "artist": "Shadmehr Aghili",
-            "files": [
-                {
-                    "url": "https://cdnmrtehran.ir/media/mp3s_64/shadmehr_aghili/shadmehr_aghili_bi_ehsas.mp3",
-                    "quality": "64"
-                },
-                {
-                    "url": "https://cdnmrtehran.ir/media/mp3s_128/shadmehr_aghili/shadmehr_aghili_bi_ehsas.mp3",
-                    "quality": "128"
-                },
-                {
-                    "url": "https://cdnmrtehran.ir/media/mp3s/shadmehr_aghili/shadmehr_aghili_bi_ehsas.mp3",
-                    "quality": "320"
-                }
-            ],
-            "cover": "https://cdnmrtehran.ir/media/mp3s/shadmehr_aghili/shadmehr_aghili_bi_ehsas.jpg",
-            "url": "https://mrtehran.com/mp3/47830/shadmehr-aghili/bi-ehsas"
+            "title": "Khosh Behalet (Live Version)",
+            "artist": "Ali Abdolmaleki",
+            "file": "https://cdnmrtehran.ir/media/mp3s/ali_abdolmaleki/ali_abdolmaleki_khosh_behalet_live_version.mp3",
+            "cover": "https://cdnmrtehran.ir/media/mp3s/ali_abdolmaleki/ali_abdolmaleki_khosh_behalet_live_version.jpg"
+        },
+        {
+            "title": "Eteraf",
+            "artist": "Ali Abdolmaleki",
+            "file": "https://cdnmrtehran.ir/media/mp3s/ali_abdolmaleki/ali_abdolmaleki_eteraf.mp3",
+            "cover": "https://cdnmrtehran.ir/media/mp3s/ali_abdolmaleki/ali_abdolmaleki_eteraf.jpg"
         },
     ]
 }
