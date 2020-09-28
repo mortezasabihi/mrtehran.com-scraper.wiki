@@ -16,24 +16,18 @@
     "status": 200,
     "data": [
         {
-            "title": "Zaman",
-            "artist": "Saeid Poursaeid",
-            "files": [
-                {
-                    "url": "https://cdnmrtehran.ir/media/mp3s_64/saeid_poursaeid/saeid_poursaeid_zaman.mp3",
-                    "quality": "64"
-                },
-                {
-                    "url": "https://cdnmrtehran.ir/media/mp3s_128/saeid_poursaeid/saeid_poursaeid_zaman.mp3",
-                    "quality": "128"
-                },
-                {
-                    "url": "https://cdnmrtehran.ir/media/mp3s/saeid_poursaeid/saeid_poursaeid_zaman.mp3",
-                    "quality": "320"
-                }
-            ],
-            "cover": "https://cdnmrtehran.ir/media/mp3s/saeid_poursaeid/saeid_poursaeid_zaman.jpg",
-            "url": "https://mrtehran.com/mp3/49554/saeid-poursaeid/zaman"
+            "title": "Banooye Bad",
+            "artist": "Azad Kamalian",
+            "url": "https://mrtehran.com/mp3/53570/azad-kamalian/banooye-bad",
+            "file": "https://cdnmrtehran.ir/media/mp3s/azad_kamalian/azad_kamalian_banooye_bad.mp3",
+            "cover": "https://cdnmrtehran.ir/media/mp3s/azad_kamalian/azad_kamalian_banooye_bad_thumb.jpg"
+        },
+        {
+            "title": "Refigh",
+            "artist": "Shahab Ramezan",
+            "url": "https://mrtehran.com/mp3/53569/shahab-ramezan/refigh",
+            "file": "https://cdnmrtehran.ir/media/mp3s/shahab_ramezan/shahab_ramezan_refigh.mp3",
+            "cover": "https://cdnmrtehran.ir/media/mp3s/shahab_ramezan/shahab_ramezan_refigh_thumb.jpg"
         },
     ]
 }
