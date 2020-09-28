@@ -142,7 +142,7 @@
 
 # Get artist albums
 
-**URL** : `/artists/57/albums`
+**URL** : `/artists/69/albums`
 
 **Method** : `GET`
 
@@ -156,10 +156,15 @@
     "status": 200,
     "data": [
         {
-            "title": "Tasvir",
-            "url": "https://mrtehran.com/mp3/42320/shadmehr-aghili/eteraf",
-            "cover": "https://cdnmrtehran.ir/media/mp3s/Shadmehr_Aghili/Albums/tasvir/tasvir_thumb.jpg"
+            "title": "Khoda Nashnas",
+            "url": "https://mrtehran.com/mp3/39770/ali-abdolmaleki/cheshmaye-man",
+            "cover": "https://cdnmrtehran.ir/media/mp3s/Ali_Abdolmaleki/Albums/Khoda_Nashnas/khoda_nashnas_thumb.jpg"
         },
+        {
+            "title": "Na Mosalmoon",
+            "url": "https://mrtehran.com/mp3/39778/ali-abdolmaleki/roo-ki-ghasam-mikhordi",
+            "cover": "https://cdnmrtehran.ir/media/mp3s/Ali_Abdolmaleki/Albums/Na_Mosalmoon/na_mosalmoon_thumb.jpg"
+        }
     ]
 }
 ```
